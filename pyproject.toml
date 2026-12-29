@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mp8"
+version = "1!0.0.1798514002"
+description = "messagepack str input from terminal"
+authors = [
+    { name = "Justin Keogh", email = "github.com@v6y.net" },
+]
+dependencies = [
+    "msgpack",
+]
+license = "ISC"
+requires-python = ">=3.12"
+
+[project.urls]
+Homepage = "https://github.com/jakeogh/mp8"
+
+[project.scripts]
+mp8 = "mp8.mp8:main"
+mpecho = "mp8.mp8:main"
+
+[tool.setuptools]
+packages = ["mp8"]
+include-package-data = true
+zip-safe = false
+
+[tool.setuptools.package-data]
+mp8 = [
+    "py.typed",
+]
